@@ -24,8 +24,7 @@
 
 [0;36m░▒▓[0;34m██[0;36m[ [1;36mNOTES [0;36m][0;34m██[0;36m▓▒░[0;34m═══════════════════════════════════════════════════════════════════════════════════════[0m
 
-  [0;37mEnergy & technology. Always happy to talk shop about energy, tech, or 19th-century[0m
-  [0;37mexistential philosophers.[0m
+  [0;37mSells electrons for a living. Moves semicolons for fun.[0m
 
 [0;36m░▒▓[0;34m────────────────────────────────────────────────────────────────────────────────────────────────────[0;36m▓▒░[0m
 [2;37m  jusc-edri.nfo                                                              berlin streets // ev // eof  [0m
